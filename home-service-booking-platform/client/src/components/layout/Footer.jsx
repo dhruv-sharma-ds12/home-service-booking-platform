@@ -192,26 +192,41 @@ function Footer() {
 
               {/* Phone */}
 
-              <div className="flex gap-3 items-start">
 
-                <FaPhone className="text-orange-500 mt-1 shrink-0" />
+{/* Phone */}
 
-                <div>
+<div className="flex gap-3 items-start">
 
-                  <p className="text-sm text-gray-500">
-                    Phone
-                  </p>
+  <FaPhone className="text-orange-500 mt-1 shrink-0" />
 
-                  <a
-                    href="tel:+918307355247"
-                    className="text-gray-400 hover:text-orange-500 transition"
-                  >
-                    +91 8307355247
-                  </a>
+  <div>
 
-                </div>
+    <p className="text-sm text-gray-500">
+      Phone
+    </p>
 
-              </div>
+    <div className="flex flex-col gap-1">
+
+      <a
+        href="tel:+918307355247"
+        className="text-gray-400 hover:text-orange-500 transition"
+      >
+        +91 8307355247
+      </a>
+
+      <a
+        href="tel:+919253741676"
+        className="text-gray-400 hover:text-orange-500 transition"
+      >
+        +91 9253741676
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+
 
 
               {/* Support Hours */}
